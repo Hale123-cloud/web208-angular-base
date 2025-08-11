@@ -1,0 +1,56 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "name": "Laptop Dell XPS 13",
+      "type": "upcoming",
+      "category": "Laptop",
+      "note": "Màn hình 13.3 inch, Intel i7, 16GB RAM.",
+      "dateStart": "2025-08-10",
+      "image": "https://via.placeholder.com/80x60?text=Dell+XPS+13"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S21",
+      "type": "ongoing",
+      "category": "Smartphone",
+      "note": "Camera 108MP, pin 4000mAh, màn hình AMOLED.",
+      "dateStart": "2025-07-01",
+      "image": "https://via.placeholder.com/80x60?text=Galaxy+S21"
+    },
+    {
+      "id": 3,
+      "name": "Apple AirPods Pro",
+      "type": "upcoming",
+      "category": "Headphones",
+      "note": "Chống ồn chủ động, sạc không dây, âm thanh chất lượng cao.",
+      "dateStart": "2025-09-01",
+      "image": "https://via.placeholder.com/80x60?text=AirPods+Pro"
+    },
+    {
+      "id": 4,
+      "name": "Sony WH-1000XM4",
+      "type": "ended",
+      "category": "Headphones",
+      "note": "Tai nghe không dây, chống ồn chủ động, pin 30 giờ.",
+      "dateStart": "2025-08-08",
+      "image": "https://via.placeholder.com/80x60?text=Sony+WH-1000XM4"
+    },
+    {
+      "id": 5,
+      "name": "Microsoft Surface Pro 8",
+      "type": "upcoming",
+      "category": "Tablet",
+      "note": "Màn hình cảm ứng 13 inch, chip Intel Gen 11, bút cảm ứng.",
+      "dateStart": "2025-08-15",
+      "image": "https://via.placeholder.com/80x60?text=Surface+Pro+8"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "email@gmail.com",
+      "password": "$2a$10$f91s927Izmnzbqzeay4dL./.3Ycrnj02DiTa.D.7Gkj41LqmwH/DG"
+    }
+  ]
+}
